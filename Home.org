@@ -4,7 +4,7 @@
 #include "stdafx.h"
 #include <string>
 #include <string.h>
-#include <iostream>
+#include <iostream>``
 #include <winsock2.h>
 #include <tchar.h>
 #pragma comment(lib , "Ws2_32.lib")
@@ -71,9 +71,9 @@ BOOL read_com(char *str, int n)
 
 /*******************************************/
 //关闭串口
-/*BOOL CloseHandle(
+BOOL CloseHandle(
 			Handle h0bject;	 
-				 )*/
+				 )
 //主函数
 int _tmain(int argc, _TCHAR* argv[])
 {
@@ -137,7 +137,7 @@ while(1)
 	read_com(d1.buff, 8192); 
 	CloseHandle(hCom);
 		
-   	srand (time(NULL));
+   	srand (time(NULL));//产生真正的随机数
 	i=rand()%10;
 	d1.n=a[i];//随机传送的差分修正量
 	
